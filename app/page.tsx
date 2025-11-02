@@ -1,4 +1,4 @@
-import FermentationChart from './components/FermentationChart';
+import EnhancedFermentationChart from './components/EnhancedFermentationChart';
 
 export default function Home() {
   return (
@@ -9,30 +9,40 @@ export default function Home() {
             Fermentation Data Dashboard
           </h1>
           <p className="text-lg text-gray-600">
-            Real-time visualization of fermentation process metrics
+            Real-time visualization of fermentation process metrics with optimal ranges
           </p>
         </header>
 
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-6">
-          {/* Complete Fermentation Data */}
-          <FermentationChart
+          {/* Cell Count & Viability - Optimal viability > 95% */}
+          <EnhancedFermentationChart
             dataFile="complete_fermentation_data.csv"
             title="Cell Count & Viability Over Time"
             xKey="Time_Hours"
             yKeys={['Cell_Count_mill_per_cc', 'Viability_Percent', 'Budding_Percent']}
             colors={['#3b82f6', '#10b981', '#f59e0b']}
+            optimalZone={{ yMin: 95, yMax: 100, label: 'Optimal Viability Zone' }}
+            referenceLines={[
+              { y: 95, label: 'Min Viability (95%)', color: '#10b981' }
+            ]}
           />
 
-          <FermentationChart
+          {/* pH & Ethanol - Optimal pH 4.0-6.0 */}
+          <EnhancedFermentationChart
             dataFile="complete_fermentation_data.csv"
             title="pH & Ethanol Levels"
             xKey="Time_Hours"
             yKeys={['pH', 'Ethanol_Percent']}
             colors={['#8b5cf6', '#ef4444']}
+            optimalZone={{ yMin: 4.0, yMax: 6.0, label: 'Optimal pH Range' }}
+            referenceLines={[
+              { y: 4.0, label: 'Min pH', color: '#f59e0b' },
+              { y: 6.0, label: 'Max pH', color: '#f59e0b' }
+            ]}
           />
 
           {/* Sugar Profile */}
-          <FermentationChart
+          <EnhancedFermentationChart
             dataFile="sugar_profile.csv"
             title="Sugar Profile Analysis"
             xKey="Time_Hours"
@@ -41,16 +51,17 @@ export default function Home() {
           />
 
           {/* Fermentation Process Metrics */}
-          <FermentationChart
+          <EnhancedFermentationChart
             dataFile="fermentation_process_metrics.csv"
             title="Process Metrics"
             xKey="Time_Hours"
             yKeys={['Cell_Count_mill_per_cc', 'Viability_Percent', 'pH']}
             colors={['#3b82f6', '#10b981', '#f59e0b']}
+            optimalZone={{ yMin: 95, yMax: 100, label: 'Optimal Zone' }}
           />
 
           {/* Byproducts Analysis */}
-          <FermentationChart
+          <EnhancedFermentationChart
             dataFile="byproducts_analysis.csv"
             title="Byproducts Analysis"
             xKey="Time_Hours"
@@ -59,7 +70,7 @@ export default function Home() {
           />
 
           {/* Fermentation Summary */}
-          <FermentationChart
+          <EnhancedFermentationChart
             dataFile="fermentation_summary.csv"
             title="Fermentation Summary"
             xKey="Time_Hours"

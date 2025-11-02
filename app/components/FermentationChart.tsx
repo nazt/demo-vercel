@@ -92,7 +92,7 @@ export default function FermentationChart({
           )}
         </button>
       </div>
-      <ResponsiveContainer width="100%" height={isFullscreen ? '90vh' : 400}>
+      <ResponsiveContainer width="100%" height={isFullscreen ? 800 : 400}>
         <LineChart data={data} margin={{ top: 5, right: 30, left: 20, bottom: 5 }}>
           <CartesianGrid strokeDasharray="3 3" />
           <XAxis dataKey={xKey} />
