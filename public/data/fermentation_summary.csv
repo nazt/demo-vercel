@@ -1,0 +1,34 @@
+Parameter,Value,Status
+Batch Number,35 / 132 / 3 / 58 C,Info
+Start Date,2015-04-01,Info
+Yeast Slurry Volume (cu.m),50,Info
+Fermenter Volume @ 17h (cu.m),1000,Info
+Volume Transferred (cu.m),785.46,Info
+Ethanol Density (kg/cu.m),0.789,Info
+,,
+Target: Cell Count @ 8hr (mill/cc),150-300,Target
+Actual: Cell Count @ 8hr (mill/cc),213,PASS
+Target: Viability (%),>85,Target
+Max Actual: Viability (%),97.97,PASS
+Target: Budding @ 12hr (%),>25,Target
+Actual: Budding @ 12hr (%),25.6,PASS
+Target: pH Range,4.5-5.0,Target
+Actual: pH Range,4.25-4.86,PASS
+Target: Ethanol (%),>8.0,Target
+Final: Ethanol (%),9.2257,PASS
+Target: DP4+ Dextrin (% w/v),<0.55,Target
+Final: DP4+ Dextrin (% w/v),0.6748,WARNING (Slightly above)
+Target: DP3 Maltotriose (% w/v),<0.14,Target
+Final: DP3 Maltotriose (% w/v),0,PASS
+Target: DP2 Maltose (% w/v),<0.1,Target
+Final: DP2 Maltose (% w/v),0.035,PASS
+Target: Glucose (% w/v),<0.02,Target
+Final: Glucose (% w/v),0.113,WARNING (Above)
+Target: Fructose (% w/v),<0.05,Target
+Final: Fructose (% w/v),0.0969,WARNING (Above)
+Target: Lactic Acid (% w/v),<0.36,Target
+Final: Lactic Acid (% w/v),0.3028,PASS
+Target: Glycerol (% w/v),<0.69,Target
+Final: Glycerol (% w/v),0.5707,PASS
+Target: Acetic Acid (% w/v),<0.02,Target
+Final: Acetic Acid (% w/v),0,PASS

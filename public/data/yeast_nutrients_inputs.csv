@@ -1,0 +1,7 @@
+Nutrient_Type,Quantity,Unit,Application
+Urea,50,kg,Slurry Tank
+Glucoamylase,5,L,Slurry Tank
+Antibiotic,100,g,Slurry Tank
+Active Dry Yeast,10,kg,Slurry Tank
+Air Control - Open Time,Open at hour 19,hours,Slurry Tank
+Air Control - Close Time,Close at hour 24,hours,Slurry Tank
